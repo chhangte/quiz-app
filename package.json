@@ -1,0 +1,14 @@
+{
+  "name": "quiz-mern-root",
+  "version": "1.0.0",
+  "description": "Root for WebQuiz MERN stack",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
